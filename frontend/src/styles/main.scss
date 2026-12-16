@@ -1,0 +1,16 @@
+@use "variables" as *;
+
+// On applique la charte aux réglages de Bootsrap
+:root {
+  --bs-body-font-family: #{$police};
+  --bs-body-color: #{$gris-fonce};
+  --bs-primary: #{$bleu};
+  --bs-link-color: #{$bleu};
+  --bs-link-hover-color: #{$bleu-fonce};
+}
+
+h1,
+h2,
+h3 {
+  color: $bleu-fonce;
+}
