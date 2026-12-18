@@ -18,3 +18,16 @@ export async function getTopArtisans() {
   }
   return reponse.json();
 }
+
+// Récupère les artisans, filtrés par catégorie et/ou par nom
+export async function getArtisans({ categorie, recherche } = {}) {
+  const params = new URLSearchParams();
+  if (categorie) params.append("categorie", categorie);
+  if (recherche) params.append("recherche", recherche);
+
+  const reponse = await fetch(`${API_URL}/artisans?${params}`);
+  if (!reponse.ok) {
+    throw new Error("Impossible de charger les artisans");
+  }
+  return reponse.json();
+}
