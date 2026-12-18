@@ -1,6 +1,6 @@
 @use "variables" as *;
 
-// On applique la charte aux réglages de Bootsrap
+// On applique la charte aux réglages de Bootstrap
 :root {
   --bs-body-font-family: #{$police};
   --bs-body-color: #{$gris-fonce};
@@ -15,6 +15,7 @@ h3 {
   color: $bleu-fonce;
 }
 
+// Logo du header
 .header-logo {
   max-width: 220px;
   height: auto;
@@ -24,12 +25,73 @@ h3 {
 .footer {
   background-color: $bleu-fonce;
   color: #fff;
+
+  a {
+    color: #fff;
+  }
+
+  address {
+    font-style: normal;
+  }
 }
 
-a {
+// Étapes de l'accueil
+.etape {
+  background-color: $bleu-clair;
+  border-radius: 0.5rem;
+  padding: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.etape-numero {
+  flex-shrink: 0;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 50%;
+  background-color: $bleu;
   color: #fff;
+  font-size: 1.5rem;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
-address {
-  font-style: normal;
+// Étoiles de notation
+.etoiles {
+  position: relative;
+  display: inline-block;
+  font-size: 1.25rem;
+  line-height: 1;
+}
+
+.etoiles-fond {
+  color: #d0d5dd;
+}
+
+.etoiles-remplies {
+  position: absolute;
+  top: 0;
+  left: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  color: $bleu;
+}
+
+// Carte artisan
+.carte-artisan {
+  border-color: $bleu-clair;
+  transition: box-shadow 0.2s;
+
+  &:hover,
+  &:focus-within {
+    box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.1);
+  }
+
+  a {
+    color: $bleu-fonce;
+    text-decoration: none;
+  }
 }

@@ -9,3 +9,12 @@ export async function getCategories() {
   }
   return reponse.json();
 }
+
+// Récupère les 3 artisans du mois
+export async function getTopArtisans() {
+  const reponse = await fetch(`${API_URL}/artisans/top`);
+  if (!reponse.ok) {
+    throw new Error("Impossible de charger les artisans du mois");
+  }
+  return reponse.json();
+}
