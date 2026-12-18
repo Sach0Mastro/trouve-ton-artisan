@@ -31,3 +31,15 @@ export async function getArtisans({ categorie, recherche } = {}) {
   }
   return reponse.json();
 }
+
+// Récupère un artisan par son id (null s'il n'existe pas)
+export async function getArtisan(id) {
+  const reponse = await fetch(`${API_URL}/artisans/${id}`);
+  if (reponse.status === 404 || reponse.status === 400) {
+    return null;
+  }
+  if (!reponse.ok) {
+    throw new Error("Impossible de charger l'artisan");
+  }
+  return reponse.json();
+}
