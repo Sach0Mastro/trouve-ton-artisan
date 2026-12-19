@@ -1,6 +1,7 @@
 import { useEffect, useState } from "react";
 import { useParams } from "react-router-dom";
 import Etoiles from "../components/Etoiles";
+import FormulaireContact from "../components/FormulaireContact";
 import PageNonTrouvee from "./PageNonTrouvee";
 import imageArtisan from "../assets/artisan.svg";
 import { getArtisan } from "../services/api";
@@ -79,6 +80,12 @@ function FicheArtisan() {
       <section className="mb-5" aria-labelledby="titre-a-propos">
         <h2 id="titre-a-propos">À propos</h2>
         <p>{artisan.a_propos}</p>
+      </section>
+
+      {/* Formulaire de contact */}
+      <section aria-labelledby="titre-contact">
+        <h2 id="titre-contact">Contacter l'artisan</h2>
+        <FormulaireContact idArtisan={artisan.id_artisan} />
       </section>
     </article>
   );

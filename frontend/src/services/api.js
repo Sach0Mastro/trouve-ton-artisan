@@ -43,3 +43,18 @@ export async function getArtisan(id) {
   }
   return reponse.json();
 }
+
+// Envoie le formulaire de contact à l'API
+export async function envoyerMessage(donnees) {
+  const reponse = await fetch(`${API_URL}/contact`, {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify(donnees),
+  });
+
+  const resultat = await reponse.json();
+  if (!reponse.ok) {
+    throw new Error(resultat.message || "Erreur lors de l'envoi du message");
+  }
+  return resultat;
+}
