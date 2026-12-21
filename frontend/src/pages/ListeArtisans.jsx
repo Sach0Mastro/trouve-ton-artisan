@@ -52,6 +52,13 @@ function ListeArtisans() {
 
   return (
     <section aria-labelledby="titre-liste">
+      {/* SEO */}
+      <title>{`${titre} | Trouve ton artisan`}</title>
+      <meta
+        name="description"
+        content={`${titre} : la liste des artisans de la région Auvergne-Rhône-Alpes, avec leur note, leur spécialité et leur ville.`}
+      />
+
       <h1 id="titre-liste" className="mb-4">
         {titre}
       </h1>

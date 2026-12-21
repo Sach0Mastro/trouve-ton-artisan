@@ -25,6 +25,12 @@ function Accueil() {
 
   return (
     <>
+      {/* SEO */}
+      <title>Trouve ton artisan | Artisans d'Auvergne-Rhône-Alpes</title>
+      <meta
+        name="description"
+        content="Trouvez et contactez un artisan de la région Auvergne-Rhône-Alpes en 4 étapes. Découvrez les artisans du mois."
+      />
       {/* Comment trouver mon artisan ? */}
       <section className="mb-5" aria-labelledby="titre-etapes">
         <h1 id="titre-etapes" className="mb-4">

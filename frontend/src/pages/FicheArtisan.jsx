@@ -52,6 +52,13 @@ function FicheArtisan() {
   // Cas 4 : on affiche la fiche
   return (
     <article className="fiche-artisan">
+      {/* SEO */}
+      <title>{`${artisan.nom} - ${artisan.specialite.nom} à ${artisan.ville} | Trouve ton artisan`}</title>
+      <meta
+        name="description"
+        content={`${artisan.nom}, ${artisan.specialite.nom.toLowerCase()} à ${artisan.ville}. Consultez sa fiche et contactez-le directement.`}
+      />
+
       <div className="row g-4 align-items-center mb-5">
         <div className="col-12 col-md-4">
           <img src={imageArtisan} alt="" className="img-fluid rounded" />
