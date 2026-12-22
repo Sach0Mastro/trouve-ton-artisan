@@ -111,4 +111,4 @@ Le site est disponible sur http://localhost:5173
 ## Liens
 
 - Maquettes Figma : [Voir les maquettes](https://www.figma.com/design/KE14Vv9gJBttoeiqx4surj/Trouve-ton-artisan?node-id=47-897&t=gPGGpB6nvGgxGIqj-1)
-- Site en ligne : _(à compléter)_
+- Site en ligne : Site en ligne : [https://tta-artisan.alwaysdata.net](https://tta-artisan.alwaysdata.net)
